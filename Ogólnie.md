@@ -1,1 +1,5 @@
-Welcome to the knotes wiki!
+## Cele projektu
+
+## Założenia
+
+## Twórcy
