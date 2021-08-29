@@ -7,6 +7,7 @@ Każda notatka zawiera swój :
 - temat
 - treść
 - etykietę
+- listę użytkowników którzy mogą ją cztać/edytować
 
 Notatki powinny zostać zapisywane do bazy danych lub też do plików
 
