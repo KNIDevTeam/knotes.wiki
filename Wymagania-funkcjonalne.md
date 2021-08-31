@@ -12,4 +12,4 @@ Każda notatka zawiera swój :
 Notatki powinny zostać zapisywane do bazy danych lub też do plików
 
 ## Udostępnianie notatek za pomocą linków
-- Domyślnie notatki mają być udostępnione, czy też nie?
+- Domyślnie notatki mają być udostępnione, czy też nie?(To byłoby dobre jako zadanie na hackaton - Mieszko)
