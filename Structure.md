@@ -16,7 +16,7 @@ Contains handler functions for the routes directory - here data from the databas
 * note_get - gets all notes of a user and lists them
 * note_details - renders edit view of a note
 * note_create_get - renders note creation form
-* note_create_post - (works partially) assigns note to user and saves it to the DB
+* note_create_post - assigns note to user and saves it to the DB
 * note_delete - (does not work) deletes a note
 * note_update - (does not work) updates a note
 
